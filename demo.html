@@ -23,8 +23,8 @@
   .hero:after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,.25) 0%, rgba(5,8,11,.12) 42%, rgba(5,8,11,.94) 100%); }
   .hero .inner { position: relative; z-index: 2; padding: 0 0 8vh; }
   .kicker { font-size: 11px; letter-spacing: .38em; color: rgba(233,225,210,.5); }
-  h1 { margin: 12px 0 4px; font-size: clamp(46px, 8vw, 104px); font-weight: 400; letter-spacing: .06em; line-height: 1.02; text-shadow: 0 4px 40px rgba(0,0,0,.55); }
-  h1 small { display: block; margin-top: 10px; font-size: clamp(15px, 2.2vw, 24px); letter-spacing: .34em; color: rgba(233,225,210,.62); }
+  h1 { margin: 12px 0 0; font-size: clamp(44px, 7vw, 92px); font-weight: 400; letter-spacing: .08em; line-height: 1.05; text-shadow: 0 4px 40px rgba(0,0,0,.55); }
+  .sub { margin-top: 8px; font-size: clamp(15px, 2.2vw, 22px); letter-spacing: .34em; color: rgba(233,225,210,.66); }
   .en { font-size: 11px; letter-spacing: .32em; color: rgba(233,225,210,.36); }
   .lead { max-width: 660px; margin: 22px 0 0; color: rgba(233,225,210,.72); font-size: 15px; }
   .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
@@ -63,7 +63,10 @@
   footer .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; }
   @media (max-width: 820px) {
     nav .links { display: none; }
-    .hero { min-height: 86vh; }
+    .hero { min-height: 100svh; }
+    .hero .inner { padding: 18vh 0 7vh; }
+    .hero .lead { font-size: 14px; line-height: 1.9; max-width: 100%; }
+    h1 { font-size: clamp(48px, 16vw, 78px); }
     .intro-grid, .scene-grid, .scene:nth-child(even) .scene-grid, .card-grid { grid-template-columns: 1fr; gap: 26px; }
     .scene:nth-child(even) .shot { order: 0; }
     .facts { margin-top: 10px; }
@@ -88,7 +91,8 @@
   <img src="images/demo/hero.webp" alt="不遇酒馆 · 月下宴席" />
   <div class="wrap inner">
     <div class="kicker">AHOLO LUX3D · 图片版 DEMO</div>
-    <h1>不遇<small>大唐失意者</small></h1>
+    <h1>不遇</h1>
+    <div class="sub">大唐失意者</div>
     <div class="en">THE ONES THE ERA MISSED</div>
     <p class="lead">你在《枫桥夜泊》的客船上醒来——你不是张继。敲一下钟，等三秒，听见一千二百年前没有等到的那个人。五个诗人，五种没有被时代接住的方式。</p>
     <div class="actions">
